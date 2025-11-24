@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.DS_Store
+.env
+.venv
+venv/
+terminals/
+outputs/
+Data/freesurfer/
+*.nii.gz
+*.fif
+nd2/data/synthetic/FHN_AN.json
